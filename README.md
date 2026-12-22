@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0d1117&text=Subhankar%20Nandi&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=50"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=AI+Engineer+%7C+ML+Developer+%7C+Data+Analyst;Turning+Data+into+Decisions;Training+models+that+matter;Building+RAG+pipelines+with+LLMs;Always+shipping%2C+always+learning"/>
+<img width="100%" src="./header.svg" alt="Subhankar Nandi: AI Engineer, ML Developer, Data Analyst. Open to work."/>
 
 <br>
 
