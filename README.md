@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./header.svg" alt="Subhankar Nandi: AI Engineer, ML Developer, Data Analyst. Open to work."/>
+<img width="100%" src="./header(1).svg" alt="Subhankar Nandi: AI Engineer, ML Developer, Data Analyst. Open to work."/>
 
 <br>
 
