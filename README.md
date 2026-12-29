@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="100%" src="./header (1).svg" alt="Subhankar Nandi: AI Engineer, ML Developer, Data Analyst. Open to work."/>
+<img width="100%" src="./header (1).svg" alt="Subhankar Nandi: Software Engineer, AI Engineer, ML Developer, Data Analyst. Open to work."/>
 
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=Subhankarnandi777&label=PROFILE+VIEWS&color=5D9C3C&style=for-the-badge&labelColor=0d1117"/>
 <img src="https://img.shields.io/github/followers/Subhankarnandi777?label=FOLLOWERS&style=for-the-badge&color=5D9C3C&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-8B5A2B?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20SDE%20ROLES-8B5A2B?style=for-the-badge&labelColor=0d1117"/>
 
 </div>
 
@@ -15,23 +15,47 @@
 | | |
 |---|---|
 | **Name** | Subhankar Nandi |
-| **Role** | AI Engineer / ML Developer / Data Analyst |
-| **Education** | B.Tech CSE (AI & ML), Institute of Engineering & Management, Kolkata |
-| **Focus** | Machine Learning, Deep Learning, GenAI, Data Analytics |
+| **Role** | Software Engineer (SDE) / AI Engineer / ML Developer / Data Analyst |
+| **Education** | B.Tech CSE (AI & ML), Institute of Engineering & Management, Kolkata (CGPA 8.39/10) |
+| **Focus** | Software Engineering, Full-Stack Development, Machine Learning, Deep Learning, GenAI, Data Analytics |
 | **Currently building** | Something with LLMs + RAG |
 | **Currently learning** | Advanced MLOps & system design |
 | **Side interest** | Writing poetry |
 | **Motto** | Learn. Build. Ship. Repeat |
-| **Status** | Open to work |
+| **Status** | Open to SDE / Software Engineering roles |
 | **Email** | subhankarnandi2006@gmail.com |
 | **Website** | [subhankar-os.vercel.app](https://subhankar-os.vercel.app) |
 
 ## 🎯 Quests
 
-- Working on real-world AI/ML and data-driven projects
+- Open to SDE and software engineering roles
+- Working on real-world software, AI/ML and data-driven projects
 - Leveling up in GenAI, LangChain & MLOps
 - Open to collaborating on AI, ML & data analytics projects
 - Ask me about model training, RAG pipelines, or dashboards
+
+## 💼 SDE Toolkit
+
+| Area | Skills |
+|---|---|
+| **Programming** | Python, Java, C, C++, SQL, JavaScript, TypeScript |
+| **Core CS** | Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks |
+| **Backend** | Node.js, Express.js, FastAPI, Flask, REST APIs, JWT |
+| **Frontend** | React, Next.js, Tailwind CSS, HTML, CSS |
+| **Databases** | MySQL, PostgreSQL, MongoDB |
+| **Hardware** | Raspberry Pi, Arduino Uno, Jetson Nano |
+| **Tools** | Git, GitHub, Docker, Linux, Vercel |
+| **Currently learning** | System Design, Advanced MLOps |
+
+## 🧭 Experience
+
+**AI-Assisted Web Developer Intern**, inAmigos Foundation (July 2026 – August 2026)
+- Built and maintained AI-assisted web features with React and Node.js.
+- Debugged, tested and deployed web components with the team.
+
+**Winter Intern**, Innovation & Entrepreneurship Development Center, IEM Kolkata / UEM Kolkata
+- Contributed to E-Sehat, an AI-powered telemedicine platform built with React Native, Node.js, Express.js and PostgreSQL.
+- Worked in a team of 6 on AI-assisted symptom checking, online consultations and healthcare management features.
 
 ## 🌀 Portals
 
