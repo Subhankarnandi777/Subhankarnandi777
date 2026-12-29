@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="100%" src="./header (1).svg" alt="Subhankar Nandi: Software Engineer, AI Engineer, ML Developer, Data Analyst. Open to work."/>
+<img width="100%" src="./header (1).svg" alt="Subhankar Nandi: Software Engineer, AI Engineer, ML Developer, Data Analyst. Open to SDE or AI/ML positions."/>
 
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=Subhankarnandi777&label=PROFILE+VIEWS&color=5D9C3C&style=for-the-badge&labelColor=0d1117"/>
 <img src="https://img.shields.io/github/followers/Subhankarnandi777?label=FOLLOWERS&style=for-the-badge&color=5D9C3C&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20SDE%20ROLES-8B5A2B?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20SDE%20%7C%20AI%2FML%20ROLES-8B5A2B?style=for-the-badge&labelColor=0d1117"/>
 
 </div>
 
@@ -22,13 +22,13 @@
 | **Currently learning** | Advanced MLOps & system design |
 | **Side interest** | Writing poetry |
 | **Motto** | Learn. Build. Ship. Repeat |
-| **Status** | Open to SDE / Software Engineering roles |
+| **Status** | Open to SDE or AI/ML positions |
 | **Email** | subhankarnandi2006@gmail.com |
 | **Website** | [subhankar-os.vercel.app](https://subhankar-os.vercel.app) |
 
 ## 🎯 Quests
 
-- Open to SDE and software engineering roles
+- Open to SDE or AI/ML positions
 - Working on real-world software, AI/ML and data-driven projects
 - Leveling up in GenAI, LangChain & MLOps
 - Open to collaborating on AI, ML & data analytics projects
